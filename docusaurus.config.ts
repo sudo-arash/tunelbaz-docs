@@ -27,7 +27,7 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          editUrl: 'https://github.com/sudo-arash/tunelbaz-docs',
+          editUrl: 'https://github.com/sudo-arash/tunelbaz-docs/tree/main/',
         },
         theme: {
           customCss: './src/css/custom.css',
