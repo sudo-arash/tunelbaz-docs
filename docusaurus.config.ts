@@ -86,7 +86,6 @@ const config: Config = {
         {
           title: 'بیشتر',
           items: [
-            { label: 'بلاگ', to: '/blog' },
             { label: 'GitHub', href: 'https://github.com/sudo-arash/tunelbaz-docs' },
           ],
         },
